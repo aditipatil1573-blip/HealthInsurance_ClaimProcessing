@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pdf2image
+pillow
+opencv-python
+pytesseract
+pandas
+numpy
+scikit-learn
+xgboost
+langchain
+langchain-openai
+openai
+reportlab
+python-dotenv
